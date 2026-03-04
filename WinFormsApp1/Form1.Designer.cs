@@ -1,4 +1,4 @@
-﻿namespace WinFormsApp1
+namespace WinFormsApp1
 {
     partial class Form1
     {
@@ -36,6 +36,7 @@
             lblStatusTitle = new Label();
             btnValidate = new Button();
             btnClear = new Button();
+            btnPagesEdit = new Button();
             grpLicenseFile.SuspendLayout();
             grpPublicKey.SuspendLayout();
             grpCredentials.SuspendLayout();
@@ -237,11 +238,25 @@
             btnClear.UseVisualStyleBackColor = false;
             btnClear.Click += btnClear_Click;
 
+            // btnPagesEdit
+            btnPagesEdit.BackColor = Color.FromArgb(59, 130, 246);
+            btnPagesEdit.FlatAppearance.BorderSize = 0;
+            btnPagesEdit.FlatStyle = FlatStyle.Flat;
+            btnPagesEdit.Font = new Font("Segoe UI", 10F, FontStyle.Bold);
+            btnPagesEdit.ForeColor = Color.White;
+            btnPagesEdit.Location = new Point(20, 495);
+            btnPagesEdit.Name = "btnPagesEdit";
+            btnPagesEdit.Size = new Size(460, 40);
+            btnPagesEdit.TabIndex = 8;
+            btnPagesEdit.Text = "Open Pages Editor (Pages Edit)";
+            btnPagesEdit.UseVisualStyleBackColor = false;
+            btnPagesEdit.Click += btnPagesEdit_Click;
+
             // Form1
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
             BackColor = Color.White;
-            ClientSize = new Size(500, 500);
+            ClientSize = new Size(500, 555);
             Controls.Add(lblTitle);
             Controls.Add(grpLicenseFile);
             Controls.Add(grpPublicKey);
@@ -249,6 +264,7 @@
             Controls.Add(pnlStatus);
             Controls.Add(btnValidate);
             Controls.Add(btnClear);
+            Controls.Add(btnPagesEdit);
             FormBorderStyle = FormBorderStyle.FixedSingle;
             MaximizeBox = false;
             Name = "Form1";
@@ -286,5 +302,6 @@
         private Label lblStatusTitle;
         private Button btnValidate;
         private Button btnClear;
+        private Button btnPagesEdit;
     }
 }
